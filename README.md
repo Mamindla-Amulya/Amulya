@@ -1,6 +1,6 @@
 <h1 align="center">Hello! please come in 😊, Welcome to my Github profile 👐🏽!</h1>
 
-[![MasterHead](https://cdn.dribbble.com/users/1364029/screenshots/16093268/media/68e82a7fb4904614a9066d6b540c14b2.gif)]
+![MasterHead](https://cdn.dribbble.com/users/1364029/screenshots/16093268/media/68e82a7fb4904614a9066d6b540c14b2.gif)
 
 <h1 align="center">Hi 👋, I'm Amulya!</h1>
 <h3 align="center">I'm a Data Scientist | Mentor </h3>
